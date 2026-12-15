@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "redteam": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["/home/YOU/mcp-redteam.sh"]
+    }
+  }
+}

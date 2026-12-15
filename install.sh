@@ -1,6 +1,6 @@
-﻿#!/bin/bash
+#!/bin/bash
 # One-click installer for the RedTeam-Tools stack (github.com/A-poc/RedTeam-Tools)
-# Usage:  curl -fsSL https://raw.githubusercontent.com/<you>/redteam-stack/main/install.sh | bash
+# Usage:  curl -fsSL https://raw.githubusercontent.com/Asad/redteam-stack/main/install.sh | bash
 set -eu
 REPO_RAW="https://raw.githubusercontent.com/Asad/redteam-stack/main"
 

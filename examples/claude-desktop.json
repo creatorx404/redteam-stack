@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "redteam": {
+      "command": "bash",
+      "args": ["/home/YOU/mcp-redteam.sh"]
+    }
+  }
+}
