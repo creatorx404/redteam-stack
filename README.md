@@ -32,14 +32,14 @@
 ## 1. Quick start (one click)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Asad/redteam-stack/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/creatorx404/redteam-stack/main/install.sh | bash
 ```
 
 What it does, in order:
 
 | Path | Behaviour |
 |---|---|
-| **Docker present** | `docker pull ghcr.io/Asad/redteam-stack:latest` (prebuilt, ~16 GB) |
+| **Docker present** | `docker pull ghcr.io/creatorx404/redteam-stack:latest` (prebuilt, ~16 GB) |
 | **Pull fails** | Builds locally from this repo (~1 h) |
 | **No Docker** | Native install on Kali/Debian via `setup-redteam.sh` (root) |
 
@@ -105,7 +105,7 @@ docker --version && jq --version
 Grab the MCP server:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Asad/redteam-stack/main/mcp-redteam.sh -o ~/mcp-redteam.sh
+curl -fsSL https://raw.githubusercontent.com/creatorx404/redteam-stack/main/mcp-redteam.sh -o ~/mcp-redteam.sh
 chmod +x ~/mcp-redteam.sh
 ```
 
@@ -375,5 +375,5 @@ printf '%s\n%s\n' \
 | `examples/openai_compatible.py` | Any OpenAI-compatible endpoint (OpenAI, Z.ai, Ollama, ...) |
 | `.github/workflows/docker.yml` | Auto-build & push image to GHCR on every push to `main` |
 
-GitHub Actions builds `ghcr.io/Asad/redteam-stack:latest` automatically — no
+GitHub Actions builds `ghcr.io/creatorx404/redteam-stack:latest` automatically — no
 local build needed after the first push.
