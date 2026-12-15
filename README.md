@@ -1,4 +1,4 @@
-# redteam-stack
+﻿# redteam-stack
 
 One-click, Docker-first packaging of the 150+ tools from
 [A-poc/RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools), plus a tiny MCP
@@ -8,7 +8,7 @@ whole toolkit with a shell tool.
 ## One-click install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/redteam-stack/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Asad/redteam-stack/main/install.sh | bash
 ```
 
 - With **Docker** present: pulls the prebuilt image from GHCR (falls back to a
@@ -39,7 +39,7 @@ docker run -it --rm redteam-tools:latest
 - **Wordlists**: seclists, rockyou (unpacked), dirb/nmap lists
 
 Layout: `/opt/redteam-tools` (repos), `/opt/redteam-tools/binaries`,
-`/root/go/bin`, `/root/.local/bin` — all on `PATH`.
+`/root/go/bin`, `/root/.local/bin` â€” all on `PATH`.
 
 ## Integrate with any LLM (MCP)
 
@@ -65,9 +65,9 @@ example.com"* and it will execute them in the container.
 
 ## Caveats
 
-- `merlin` server download 404s upstream — skipped.
-- `gitrob` is broken upstream (Go API change) — source only.
-- `adidnsdump` is not on PyPI — use the repo version.
+- `merlin` server download 404s upstream â€” skipped.
+- `gitrob` is broken upstream (Go API change) â€” source only.
+- `adidnsdump` is not on PyPI â€” use the repo version.
 - Rubeus, SharpUp, Certify, Seatbelt etc. are **Windows** tools: source is
   cloned (mingw-w64 included) but they must be compiled for Windows targets.
 - Brute Ratel is paid and not included.
@@ -76,11 +76,11 @@ example.com"* and it will execute them in the container.
 
 | File | Purpose |
 |---|---|
-| `install.sh` | One-click installer (GHCR pull → local build → native fallback) |
+| `install.sh` | One-click installer (GHCR pull â†’ local build â†’ native fallback) |
 | `Dockerfile` | `kalilinux/kali-rolling` + full toolchain |
-| `setup-redteam.sh` | Native installer (sections 0–7, logs to `/var/log/redteam-setup.log`) |
+| `setup-redteam.sh` | Native installer (sections 0â€“7, logs to `/var/log/redteam-setup.log`) |
 | `mcp-redteam.sh` | Stdio MCP server wrapping the container for LLM clients |
 | `.github/workflows/docker.yml` | Auto-build & push image to GHCR on every push to `main` |
 
-GitHub Actions builds `ghcr.io/OWNER/redteam-stack:latest` automatically —
+GitHub Actions builds `ghcr.io/Asad/redteam-stack:latest` automatically â€”
 no local build needed after the first push.
